@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">Kul Eish</string>
+    <string name="title_first">Kul Eish — Plan</string>
+    <string name="title_second">Your meals with ease</string>
+    <string name="description">Discover delicious daily recipes, watch step-by-step videos, and plan your weekly meals with cloud sync.</string>
+    <string name="start_now">Get Started</string>
+    <string name="login">Continue as Guest</string>
+    <string name="have_account">Already have an account?</string>
+    <string name="sign_in_link">Log In</string>
 </resources>

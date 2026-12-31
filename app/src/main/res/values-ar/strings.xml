@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">كل عيش</string>
+    <string name="title_first">كل عيش — خطط</string>
+    <string name="title_second">وجباتك بكل سهولة</string>
+    <string name="description">اكتشف أشهى الوصفات اليومية، شاهد فيديوهات التحضير خطوة بخطوة، ونظّم جدول وجباتك الأسبوعي مع المزامنة السحابية.</string>
+    <string name="start_now">ابدأ الآن</string>
+    <string name="login">الدخول كزائر</string>
+    <string name="have_account">لديك حساب بالفعل؟</string>
+    <string name="sign_in_link">تسجيل الدخول</string>
+</resources>

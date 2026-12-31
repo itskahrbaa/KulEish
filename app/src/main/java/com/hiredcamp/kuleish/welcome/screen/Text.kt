@@ -1,4 +1,4 @@
-package com.hiredcamp.kuleish.ui.theme
+package com.hiredcamp.kuleish.welcome.screen
 
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.Text
@@ -12,15 +12,13 @@ import androidx.compose.ui.unit.sp
 import com.hiredcamp.kuleish.R
 
 @Composable
-fun TitleText(text : String,modifier: Modifier = Modifier) {
-
+fun TitleText(text: String, modifier: Modifier = Modifier) {
     Text(
         text = text,
         color = Color.Black,
         fontSize = 30.sp,
-        fontFamily = FontFamily(Font(R.font.tajawal_bold)),
+        fontFamily = FontFamily(Font(R.font.thmanyahserifdisplay_bold)),
         textAlign = TextAlign.Center,
-        modifier = Modifier.fillMaxWidth()
+        modifier = modifier.fillMaxWidth()
     )
-    
 }
