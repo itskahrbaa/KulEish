@@ -1,9 +1,9 @@
-package com.hiredcamp.feature
+package com.hiredcamp.kuleish.feature
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.google.firebase.auth.FirebaseAuth
-import com.hiredcamp.data.repository.AuthRepository
+import com.hiredcamp.kuleish.data.repository.AuthRepository
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch

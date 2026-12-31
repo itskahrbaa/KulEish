@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">كُل عيش</string>
+    <string name="welcome_screen_heading">كل عيش — خطط\nوجباتك بكل سهولة</string>
+    <string name="welcome_screen_description">اكتشف أشهى الوصفات اليومية، شاهد فيديوهات\nالتحضير خطوة بخطوة، ونظّم جدول وجباتك الأسبوعي مع\nالمزامنة السحابية.</string>
+    <string name="login_ask">لديك حساب بالفعل؟</string>
+    <string name="login_text_btn">تسجيل الدخول</string>
+    <string name="contine_as_guest">الدخول كزائر</string>
+    <string name="signup_btn">سجّل وابدأ الآن</string>
+
+</resources>

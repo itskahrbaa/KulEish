@@ -1,4 +1,4 @@
-package com.hiredcamp.feature
+package com.hiredcamp.kuleish.feature
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column

@@ -1,4 +1,4 @@
-package com.hiredcamp.feature
+package com.hiredcamp.kuleish.feature
 
 sealed interface AuthState {
     data object Loading : AuthState

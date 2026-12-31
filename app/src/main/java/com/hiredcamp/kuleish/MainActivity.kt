@@ -11,7 +11,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import com.hiredcamp.feature.AuthScreen
+import com.hiredcamp.kuleish.presentation.welcome_screen.WelcomeScreen
 import com.hiredcamp.kuleish.ui.theme.KulEishTheme
 
 class MainActivity : ComponentActivity() {
@@ -21,17 +21,9 @@ class MainActivity : ComponentActivity() {
         setContent {
             KulEishTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    AuthScreen()
+                    WelcomeScreen()
                 }
             }
         }
     }
-}
-
-@Composable
-fun ThanksFor(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Thanks $name!, for this opportunity!",
-        modifier = modifier
-    )
 }
