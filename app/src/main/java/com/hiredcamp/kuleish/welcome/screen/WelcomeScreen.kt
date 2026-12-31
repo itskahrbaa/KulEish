@@ -23,7 +23,7 @@ import androidx.compose.ui.unit.sp
 import com.hiredcamp.kuleish.R
 
 @Composable
-fun WelcomeScreen(modifier: Modifier = Modifier) {
+fun WelcomeScreen(modifier: Modifier = Modifier, onSignInClick: () -> Unit) {
 
     val backgroundColor = Color(0xFFEEEEEE)
 
@@ -117,16 +117,16 @@ fun WelcomeScreen(modifier: Modifier = Modifier) {
             ) { }
         }
 
-        // مساحة تحت الزراير
-        Spacer(modifier = Modifier.height(80.dp))
+        // مساحة تحت الزراي
 
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(20.dp),
+                .padding(8.dp),
             horizontalArrangement = Arrangement.Center
         ) {
-            Text(text = stringResource(R.string.have_account))
+            Text(text = stringResource(R.string.have_account),
+                color = Color.Black)
 
             Spacer(modifier = Modifier.width(4.dp))
 
@@ -135,7 +135,7 @@ fun WelcomeScreen(modifier: Modifier = Modifier) {
                 color = Color(0xFFA53500),
                 textDecoration = TextDecoration.Underline,
                 modifier = Modifier.clickable {
-                    // هنا الكود اللي يحصل لما تدوس
+                    onSignInClick()
                 }
             )
         }
