@@ -3,6 +3,7 @@ plugins {
     alias(libs.plugins.kotlin.compose)
     // Google services Gradle plugin
     id("com.google.gms.google-services")
+    kotlin("plugin.serialization") version "2.2.10"
 }
 
 android {
@@ -55,6 +56,10 @@ dependencies {
     implementation(libs.kotlinx.coroutines.play.services)
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.11.1")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.11.1")
+    implementation("androidx.navigation:navigation-compose:2.10.2")
+
+    // JSON serialization library, works with the Kotlin serialization plugin
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
 
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
